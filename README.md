@@ -142,7 +142,7 @@ A customer-facing mobile application for the Yjeek service platform, designed fo
 - Push notifications
 - REST API integration
 
-**Tech Stack:** `Flutter` `Dart` `REST API` `Firebase` `Payment Integration` `Google Map` `Phone Number Verification` 
+**Tech Stack:** `Flutter` `Dart` `REST API` `Firebase` `FireStore` `Payment Integration` `Google Map` `Phone Number Verification` 
 
 🔗 [View Repository](https://github.com/Palash-Chandra-Roy/yjeek-customar-app)
 
